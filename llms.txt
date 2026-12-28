@@ -1,0 +1,34 @@
+# Free AI SEO Tools
+
+> 22 free AI, SEO and utility tools for bloggers, creators and marketers. No sign-up, no limits — every tool runs instantly in your browser.
+
+## Tools
+
+- [Age Calculator](https://hisab821-eng.github.io/tools/age-calculator.html): Calculate your exact age in years, months and days free. Enter your date of birth to see your age, total days lived and days to your next birthday.
+- [AI Alt Text Generator](https://hisab821-eng.github.io/tools/ai-alt-text-generator.html): Generate SEO-friendly image alt text free. Describe your image and keyword to create clear alt text that helps Google understand and rank images.
+- [AI Blog Idea Generator](https://hisab821-eng.github.io/tools/ai-blog-idea-generator.html): Never run out of content with this free AI blog idea generator. Enter your niche and get fresh blog post ideas with angles your readers will love.
+- [AI Blog Title Generator](https://hisab821-eng.github.io/tools/ai-blog-title-generator.html): Generate catchy SEO blog titles in seconds with our free AI blog title generator. Enter a keyword and get proven title ideas that earn more clicks.
+- [AI Caption Generator](https://hisab821-eng.github.io/tools/ai-caption-generator.html): Write engaging social media captions in seconds with this free AI caption generator. Enter your topic and tone to get ready captions for any post.
+- [AI Hashtag Generator](https://hisab821-eng.github.io/tools/ai-hashtag-generator.html): Generate relevant hashtags for Instagram, YouTube, TikTok and Pinterest free. Enter a keyword and copy ready hashtag sets to grow your reach fast.
+- [AI Keyword Suggestion Tool](https://hisab821-eng.github.io/tools/ai-keyword-suggestion-tool.html): Find long-tail keyword ideas free with this keyword suggestion tool. Enter a seed keyword to get question, comparison and buyer-intent keywords.
+- [AI Meta Description Generator](https://hisab821-eng.github.io/tools/ai-meta-description-generator.html): Create a perfect 140 to 150 character meta description free. Enter your keyword and benefit to generate an SEO description that earns more clicks.
+- [AI Paragraph Rewriter](https://hisab821-eng.github.io/tools/ai-paragraph-rewriter.html): Rewrite paragraphs in fresh words with this free paragraph rewriter. Paste your text to get a clearer version while keeping the original meaning.
+- [BMI Calculator](https://hisab821-eng.github.io/tools/bmi-calculator.html): Calculate your Body Mass Index free. Enter height and weight to see your BMI, health category and healthy weight range instantly with this tool now.
+- [Case Converter](https://hisab821-eng.github.io/tools/case-converter.html): Convert text to UPPERCASE, lowercase, Title Case, Sentence case and more free. Paste your text and copy the converted result instantly in one click.
+- [EMI Calculator](https://hisab821-eng.github.io/tools/emi-calculator.html): Calculate monthly loan EMI free. Enter loan amount, interest rate and tenure to see monthly payment, total interest and total payable amount.
+- [Keyword Density Checker](https://hisab821-eng.github.io/tools/keyword-density-checker.html): Check keyword density free. Paste your article and keyword to see count, density percentage and top repeated words so you can optimize your content.
+- [Meta Description Checker](https://hisab821-eng.github.io/tools/meta-description-checker.html): Check your meta description length free. See character count, ideal 140 to 150 range, keyword presence and a Google-style preview for better SEO.
+- [Password Generator](https://hisab821-eng.github.io/tools/password-generator.html): Generate strong, secure random passwords free in your browser. Choose length and character types to create safe passwords that stay fully private.
+- [Pinterest Pin Title Generator](https://hisab821-eng.github.io/tools/pinterest-pin-title-generator.html): Generate keyword-rich Pinterest Pin titles free. Enter your product or topic to get short, clickable Pin titles and descriptions that drive saves.
+- [QR Code Generator](https://hisab821-eng.github.io/tools/qr-code-generator.html): Create free QR codes for links, text, Wi-Fi and more. Enter your content to generate a scannable QR code instantly and download it as an image now.
+- [Reading Time Calculator](https://hisab821-eng.github.io/tools/reading-time-calculator.html): Calculate reading time and speaking time free. Paste your article to see word count and how many minutes readers need, perfect for blogs and posts.
+- [Slug Generator](https://hisab821-eng.github.io/tools/slug-generator.html): Create clean SEO-friendly URL slugs free. Enter any title to instantly generate a lowercase, hyphenated slug without special characters, ready now.
+- [Title Length Checker](https://hisab821-eng.github.io/tools/title-length-checker.html): Check your SEO title length free. See character count, pixel width estimate and whether your title fits Google results. Try it now, no sign-up.
+- [Word Counter](https://hisab821-eng.github.io/tools/word-counter.html): Count words, characters, sentences and paragraphs free with this accurate online word counter. Paste your text for instant counts and reading time.
+- [YouTube Title & Description Generator](https://hisab821-eng.github.io/tools/youtube-title-description-generator.html): Create clickable YouTube titles and SEO descriptions free. Enter your video topic to generate title options, a full description and hashtags fast.
+
+## Pages
+
+- [About](https://hisab821-eng.github.io/about.html)
+- [Privacy Policy](https://hisab821-eng.github.io/privacy.html)
+- [Contact](https://hisab821-eng.github.io/contact.html)
